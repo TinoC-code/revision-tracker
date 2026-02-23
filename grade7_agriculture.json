@@ -1,0 +1,37 @@
+{
+  "subject": "Grade 7 Agriculture",
+  "topics": [
+    {
+      "topic_name": "Crop Production",
+      "subtopics": [
+        {
+          "subtopic_name": "Types of Crops",
+          "content": "Crops can be classified as food crops or cash crops. Examples of food crops include maize and beans.",
+          "questions": [
+            {
+              "question": "Which of the following is a food crop?",
+              "options": ["Cotton", "Tobacco", "Maize", "Tea"],
+              "answer": "Maize"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Soil Preparation",
+          "content": "Soil preparation involves clearing land, ploughing and harrowing to make soil suitable for planting.",
+          "questions": [
+            {
+              "question": "Why is soil ploughed before planting?",
+              "options": [
+                "To remove crops",
+                "To loosen the soil",
+                "To kill seeds",
+                "To water plants"
+              ],
+              "answer": "To loosen the soil"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

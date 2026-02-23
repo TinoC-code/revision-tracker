@@ -1,0 +1,38 @@
+{
+  "subject": "O-Level Chemistry",
+  "topics": [
+    {
+      "topic_name": "States of Matter",
+      "subtopics": [
+        {
+          "subtopic_name": "Solids, Liquids and Gases",
+          "content": "Matter exists as solid, liquid or gas depending on particle arrangement and energy.",
+          "questions": [
+            {
+              "question": "Which state has a fixed shape?",
+              "options": ["Solid", "Liquid", "Gas", "Plasma"],
+              "answer": "Solid"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Atomic Structure",
+      "subtopics": [
+        {
+          "subtopic_name": "Structure of an Atom",
+          "content": "An atom consists of protons, neutrons and electrons.",
+          "questions": [
+            {
+              "question": "Which particle has a negative charge?",
+              "options": ["Proton", "Neutron", "Electron", "Nucleus"],
+              "answer": "Electron"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+/* General body */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* Forms container */
+.form-container {
+    position: relative;
+    z-index: 1;
+    background: rgba(0,0,0,0.7);
+    padding: 40px;
+    border-radius: 25px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    backdrop-filter: blur(5px);
+    text-align: center;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+}
+
+input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+/* Buttons */
+.get-started-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff00cc, #3333ff);
+    padding: 15px 50px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2em;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.get-started-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* Smaller button for links */
+.small-btn {
+    padding: 10px 30px;
+    font-size: 1em;
+}
+
+/* Fade-in */
+@keyframes fadeIn {
+    0% {opacity: 0; transform: translateY(-20px);}
+    100% {opacity: 1; transform: translateY(0);}
+}
+
+/* Subjects page */
+.subject-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-width: 900px;
+    z-index: 1;
+}
+
+.subject-list li {
+    display: flex;
+    justify-content: center;
+}
+
+.subject-list a {
+    display: inline-block;
+    width: 100%;
+    padding: 25px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff00cc, #3333ff);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.2em;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+}
+
+.subject-list a:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* Welcome page */
+.welcome-container {
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.welcome-container h1 {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ff00cc, #3333ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.welcome-container p {
+    font-size: 1.3em;
+    margin-bottom: 50px;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Syllatrack Subjects</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Syllabus Revision Tracker</h1>
+<p>Select a subject to begin revision</p>
+
+<ul class="subject-list">
+    {% for level, subject, filename in subjects %}
+        <li><a href="/subject/{{ filename }}">{{ subject }} ({{ level }})</a></li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>

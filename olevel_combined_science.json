@@ -1,0 +1,170 @@
+{
+  "subject": "O-Level Combined Science",
+  "topics": [
+    {
+      "topic_name": "Scientific Skills and Safety",
+      "subtopics": [
+        {
+          "subtopic_name": "Laboratory Safety",
+          "content": "Laboratory safety rules help prevent accidents. Protective clothing such as goggles and lab coats must be worn. Chemicals should never be tasted or smelled directly.",
+          "questions": [
+            {
+              "question": "Why are goggles worn in the laboratory?",
+              "options": ["To look professional", "To protect eyes", "To identify chemicals", "To increase vision"],
+              "answer": "To protect eyes"
+            },
+            {
+              "question": "Which action is unsafe?",
+              "options": ["Wearing gloves", "Reading labels", "Tasting chemicals", "Using tongs"],
+              "answer": "Tasting chemicals"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Biology: Living and Non-Living Things",
+      "subtopics": [
+        {
+          "subtopic_name": "Characteristics of Living Things",
+          "content": "Living things show seven life processes: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion and Nutrition (MRS GREN).",
+          "questions": [
+            {
+              "question": "Which process produces energy?",
+              "options": ["Growth", "Respiration", "Reproduction", "Excretion"],
+              "answer": "Respiration"
+            },
+            {
+              "question": "Which is NOT a life process?",
+              "options": ["Nutrition", "Movement", "Decay", "Growth"],
+              "answer": "Decay"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Biology: Human Systems",
+      "subtopics": [
+        {
+          "subtopic_name": "Digestive System",
+          "content": "The digestive system breaks down food into simpler substances that can be absorbed into the bloodstream.",
+          "questions": [
+            {
+              "question": "Where does digestion begin?",
+              "options": ["Stomach", "Small intestine", "Mouth", "Large intestine"],
+              "answer": "Mouth"
+            },
+            {
+              "question": "Which organ absorbs digested food?",
+              "options": ["Stomach", "Small intestine", "Liver", "Pancreas"],
+              "answer": "Small intestine"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Chemistry: States of Matter",
+      "subtopics": [
+        {
+          "subtopic_name": "Solids, Liquids and Gases",
+          "content": "Matter exists as solid, liquid or gas depending on particle arrangement and energy.",
+          "questions": [
+            {
+              "question": "Which state of matter has particles closely packed?",
+              "options": ["Gas", "Liquid", "Solid", "Plasma"],
+              "answer": "Solid"
+            },
+            {
+              "question": "Which state has no fixed shape?",
+              "options": ["Solid", "Liquid", "Gas", "All"],
+              "answer": "All"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Chemistry: Acids, Bases and Salts",
+      "subtopics": [
+        {
+          "subtopic_name": "Acids and Bases",
+          "content": "Acids produce hydrogen ions in solution while bases produce hydroxide ions.",
+          "questions": [
+            {
+              "question": "Which substance is acidic?",
+              "options": ["Soap", "Lemon juice", "Salt water", "Sodium hydroxide"],
+              "answer": "Lemon juice"
+            },
+            {
+              "question": "What colour does blue litmus turn in acid?",
+              "options": ["Red", "Blue", "Green", "Yellow"],
+              "answer": "Red"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Physics: Forces and Motion",
+      "subtopics": [
+        {
+          "subtopic_name": "Forces",
+          "content": "A force is a push or pull that can change the shape, direction or speed of an object.",
+          "questions": [
+            {
+              "question": "Which is a contact force?",
+              "options": ["Gravity", "Magnetism", "Friction", "Electrostatic"],
+              "answer": "Friction"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Physics: Energy",
+      "subtopics": [
+        {
+          "subtopic_name": "Forms of Energy",
+          "content": "Energy exists in different forms such as kinetic, potential, chemical, heat and electrical energy.",
+          "questions": [
+            {
+              "question": "Energy due to motion is called:",
+              "options": ["Potential", "Chemical", "Kinetic", "Heat"],
+              "answer": "Kinetic"
+            },
+            {
+              "question": "Which energy is stored in food?",
+              "options": ["Heat", "Chemical", "Electrical", "Light"],
+              "answer": "Chemical"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Physics: Electricity",
+      "subtopics": [
+        {
+          "subtopic_name": "Simple Electric Circuits",
+          "content": "An electric circuit must be complete for current to flow. Components include cells, wires, switches and bulbs.",
+          "questions": [
+            {
+              "question": "What happens if a circuit is broken?",
+              "options": ["Current flows", "Bulb brightens", "Current stops", "Voltage increases"],
+              "answer": "Current stops"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

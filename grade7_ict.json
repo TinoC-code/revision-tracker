@@ -1,0 +1,37 @@
+{
+  "subject": "Grade 7 ICT",
+  "topics": [
+    {
+      "topic_name": "Computer Basics",
+      "subtopics": [
+        {
+          "subtopic_name": "Parts of a Computer",
+          "content": "A computer has hardware parts such as the monitor, keyboard, mouse and system unit.",
+          "questions": [
+            {
+              "question": "Which part of a computer is used to type?",
+              "options": ["Monitor", "Mouse", "Keyboard", "Printer"],
+              "answer": "Keyboard"
+            },
+            {
+              "question": "Which device shows output?",
+              "options": ["Keyboard", "Mouse", "Monitor", "Scanner"],
+              "answer": "Monitor"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Uses of Computers",
+          "content": "Computers are used for typing, communication, learning, storing information and entertainment.",
+          "questions": [
+            {
+              "question": "Which of the following is a use of a computer?",
+              "options": ["Cooking", "Typing letters", "Ploughing", "Fishing"],
+              "answer": "Typing letters"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

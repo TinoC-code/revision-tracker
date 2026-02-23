@@ -1,0 +1,69 @@
+{
+  "subject": "Grade 7 Mathematics",
+  "topics": [
+    {
+      "topic_name": "Whole Numbers",
+      "subtopics": [
+        {
+          "subtopic_name": "Place Value",
+          "content": "Place value is the value of a digit based on its position in a number. It includes units, tens, hundreds, thousands and beyond.",
+          "questions": [
+            {
+              "question": "What is the place value of 6 in 4,683?",
+              "options": ["6", "60", "600", "6000"],
+              "answer": "600"
+            },
+            {
+              "question": "Which digit is in the thousands place in 7,542?",
+              "options": ["7", "5", "4", "2"],
+              "answer": "7"
+            },
+            {
+              "question": "The value of digit 9 in 19,204 is:",
+              "options": ["9", "90", "900", "9000"],
+              "answer": "9000"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Rounding Numbers",
+          "content": "Rounding numbers makes them easier to work with by approximating to the nearest ten, hundred or thousand.",
+          "questions": [
+            {
+              "question": "Round 4,673 to the nearest hundred.",
+              "options": ["4,600", "4,700", "4,670", "4,680"],
+              "answer": "4,700"
+            },
+            {
+              "question": "Round 2,345 to the nearest ten.",
+              "options": ["2,340", "2,350", "2,300", "2,345"],
+              "answer": "2,350"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Fractions",
+      "subtopics": [
+        {
+          "subtopic_name": "Equivalent Fractions",
+          "content": "Equivalent fractions are fractions that have the same value even though they look different.",
+          "questions": [
+            {
+              "question": "Which fraction is equivalent to 1/2?",
+              "options": ["2/4", "1/4", "3/4", "2/3"],
+              "answer": "2/4"
+            },
+            {
+              "question": "Which of the following equals 3/6?",
+              "options": ["1/2", "2/3", "1/3", "3/5"],
+              "answer": "1/2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

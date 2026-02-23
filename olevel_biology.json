@@ -1,0 +1,109 @@
+{
+  "subject": "O-Level Biology",
+  "topics": [
+    {
+      "topic_name": "Characteristics and Classification of Living Organisms",
+      "subtopics": [
+        {
+          "subtopic_name": "Characteristics of Living Organisms",
+          "content": "Living organisms show seven life processes known as MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion and Nutrition.",
+          "questions": [
+            {
+              "question": "Which process involves the removal of waste substances?",
+              "options": ["Nutrition", "Respiration", "Excretion", "Growth"],
+              "answer": "Excretion"
+            },
+            {
+              "question": "Which is NOT a characteristic of living organisms?",
+              "options": ["Movement", "Growth", "Decay", "Reproduction"],
+              "answer": "Decay"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Classification",
+          "content": "Classification groups organisms based on similarities and differences into kingdoms such as Animals, Plants, Fungi, Protoctista and Prokaryotes.",
+          "questions": [
+            {
+              "question": "Bacteria belong to which kingdom?",
+              "options": ["Animals", "Plants", "Fungi", "Prokaryotes"],
+              "answer": "Prokaryotes"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Cell Structure and Organisation",
+      "subtopics": [
+        {
+          "subtopic_name": "Animal and Plant Cells",
+          "content": "Cells are the basic units of life. Plant cells have a cell wall, chloroplasts and a large vacuole which animal cells lack.",
+          "questions": [
+            {
+              "question": "Which structure is found only in plant cells?",
+              "options": ["Nucleus", "Cell membrane", "Cell wall", "Mitochondrion"],
+              "answer": "Cell wall"
+            },
+            {
+              "question": "Which organelle controls cell activities?",
+              "options": ["Nucleus", "Ribosome", "Vacuole", "Cell wall"],
+              "answer": "Nucleus"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Movement of Substances",
+      "subtopics": [
+        {
+          "subtopic_name": "Diffusion and Osmosis",
+          "content": "Diffusion is movement from high to low concentration. Osmosis is diffusion of water through a semi-permeable membrane.",
+          "questions": [
+            {
+              "question": "Osmosis involves the movement of:",
+              "options": ["Salts", "Oxygen", "Water", "Glucose"],
+              "answer": "Water"
+            },
+            {
+              "question": "Diffusion does NOT require:",
+              "options": ["Energy", "Particles", "Concentration gradient", "Space"],
+              "answer": "Energy"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Nutrition in Plants and Animals",
+      "subtopics": [
+        {
+          "subtopic_name": "Photosynthesis",
+          "content": "Photosynthesis is the process by which green plants manufacture food using carbon dioxide, water and light energy.",
+          "questions": [
+            {
+              "question": "Which gas is used in photosynthesis?",
+              "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+              "answer": "Carbon dioxide"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Human Digestive System",
+          "content": "The digestive system breaks down food into simpler substances for absorption.",
+          "questions": [
+            {
+              "question": "Where does most absorption occur?",
+              "options": ["Stomach", "Large intestine", "Small intestine", "Mouth"],
+              "answer": "Small intestine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

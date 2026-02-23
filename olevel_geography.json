@@ -1,0 +1,38 @@
+{
+  "subject": "O-Level Geography",
+  "topics": [
+    {
+      "topic_name": "Weather and Climate",
+      "subtopics": [
+        {
+          "subtopic_name": "Elements of Weather",
+          "content": "Weather elements include temperature, rainfall, wind, humidity and pressure.",
+          "questions": [
+            {
+              "question": "Which instrument measures temperature?",
+              "options": ["Barometer", "Thermometer", "Rain gauge", "Anemometer"],
+              "answer": "Thermometer"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Rivers",
+      "subtopics": [
+        {
+          "subtopic_name": "River Features",
+          "content": "Rivers have features such as meanders, waterfalls, deltas and floodplains.",
+          "questions": [
+            {
+              "question": "A river bend is called a:",
+              "options": ["Delta", "Meander", "Waterfall", "Gorge"],
+              "answer": "Meander"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

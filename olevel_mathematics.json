@@ -1,0 +1,166 @@
+{
+  "subject": "O-Level Mathematics",
+  "topics": [
+    {
+      "topic_name": "Number",
+      "subtopics": [
+        {
+          "subtopic_name": "Integers and Rational Numbers",
+          "content": "Integers include positive and negative whole numbers. Rational numbers can be expressed as fractions or decimals.",
+          "questions": [
+            {
+              "question": "Which of the following is an integer?",
+              "options": ["1/2", "-3", "0.25", "√2"],
+              "answer": "-3"
+            },
+            {
+              "question": "Which is a rational number?",
+              "options": ["π", "√3", "0.75", "√5"],
+              "answer": "0.75"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Factors, Multiples and Primes",
+          "content": "A factor divides a number exactly. Prime numbers have exactly two factors: 1 and itself.",
+          "questions": [
+            {
+              "question": "Which number is prime?",
+              "options": ["9", "15", "17", "21"],
+              "answer": "17"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Algebra",
+      "subtopics": [
+        {
+          "subtopic_name": "Algebraic Expressions",
+          "content": "Algebraic expressions use letters to represent numbers. Like terms can be simplified.",
+          "questions": [
+            {
+              "question": "Simplify: 3x + 5x",
+              "options": ["8", "15x", "8x", "x"],
+              "answer": "8x"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Linear Equations",
+          "content": "Linear equations contain variables with power 1. They can be solved by balancing both sides.",
+          "questions": [
+            {
+              "question": "Solve: 2x + 3 = 11",
+              "options": ["3", "4", "5", "6"],
+              "answer": "4"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Geometry",
+      "subtopics": [
+        {
+          "subtopic_name": "Angles",
+          "content": "Angles on a straight line add up to 180°. Angles around a point add up to 360°.",
+          "questions": [
+            {
+              "question": "What is the sum of angles around a point?",
+              "options": ["90°", "180°", "270°", "360°"],
+              "answer": "360°"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Triangles",
+          "content": "The sum of interior angles in a triangle is 180°.",
+          "questions": [
+            {
+              "question": "A triangle has angles 50° and 60°. What is the third angle?",
+              "options": ["50°", "60°", "70°", "80°"],
+              "answer": "70°"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Mensuration",
+      "subtopics": [
+        {
+          "subtopic_name": "Perimeter and Area",
+          "content": "Perimeter is the distance around a shape. Area is the space inside a shape.",
+          "questions": [
+            {
+              "question": "What is the area of a rectangle 5 cm by 4 cm?",
+              "options": ["9 cm²", "18 cm²", "20 cm²", "40 cm²"],
+              "answer": "20 cm²"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Volume",
+          "content": "Volume measures the space occupied by a solid object.",
+          "questions": [
+            {
+              "question": "Volume of a cube with side 3 cm is:",
+              "options": ["9 cm³", "18 cm³", "27 cm³", "36 cm³"],
+              "answer": "27 cm³"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Statistics",
+      "subtopics": [
+        {
+          "subtopic_name": "Data Collection",
+          "content": "Data can be collected using questionnaires, observations or experiments.",
+          "questions": [
+            {
+              "question": "Which method uses questions?",
+              "options": ["Experiment", "Observation", "Questionnaire", "Simulation"],
+              "answer": "Questionnaire"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Mean, Median and Mode",
+          "content": "Mean is the average, median is the middle value, and mode is the most frequent value.",
+          "questions": [
+            {
+              "question": "Find the mean of 2, 4, 6.",
+              "options": ["3", "4", "5", "6"],
+              "answer": "4"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Trigonometry",
+      "subtopics": [
+        {
+          "subtopic_name": "Trigonometric Ratios",
+          "content": "Sine, cosine and tangent relate angles to sides in right-angled triangles.",
+          "questions": [
+            {
+              "question": "sin θ = opposite / ?",
+              "options": ["hypotenuse", "adjacent", "perimeter", "base"],
+              "answer": "hypotenuse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

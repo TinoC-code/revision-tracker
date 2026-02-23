@@ -1,0 +1,21 @@
+{
+  "subject": "A-Level Literature in English",
+  "topics": [
+    {
+      "topic_name": "Poetry",
+      "subtopics": [
+        {
+          "subtopic_name": "Poetic Devices",
+          "content": "Poetic devices include metaphor, simile, imagery and symbolism.",
+          "questions": [
+            {
+              "question": "A comparison using 'like' or 'as' is called:",
+              "options": ["Metaphor", "Simile", "Irony", "Symbol"],
+              "answer": "Simile"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

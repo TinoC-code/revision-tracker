@@ -1,0 +1,37 @@
+{
+  "subject": "A-Level Chemistry",
+  "topics": [
+    {
+      "topic_name": "Atomic Structure",
+      "subtopics": [
+        {
+          "subtopic_name": "Orbitals",
+          "content": "Electrons occupy orbitals with specific energy levels.",
+          "questions": [
+            {
+              "question": "Maximum electrons in an s orbital?",
+              "options": ["1", "2", "6", "10"],
+              "answer": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic_name": "Organic Chemistry",
+      "subtopics": [
+        {
+          "subtopic_name": "Alkanes",
+          "content": "Alkanes are saturated hydrocarbons with single bonds only.",
+          "questions": [
+            {
+              "question": "General formula of alkanes?",
+              "options": ["CnH2n", "CnH2n+2", "CnHn", "CnH2n-2"],
+              "answer": "CnH2n+2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "subject": "Physical Education & Arts",
+  "level": "Grade 7",
+  "sections": [
+    {
+      "name": "Physical Education",
+      "topics": [
+        {
+          "topic_name": "Fitness",
+          "subtopics": [
+            {
+              "name": "Warm-up exercises",
+              "assessment": {
+                "type": "topic_exam",
+                "total_marks": 10,
+                "questions": [
+                  {"question": "State two benefits of warm-up exercises.", "marks": 4, "command_word": "State"},
+                  {"question": "Explain why stretching is important before exercise.", "marks": 6, "command_word": "Explain"}
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arts",
+      "topics": [
+        {
+          "topic_name": "Drawing",
+          "subtopics": [
+            {
+              "name": "Shapes and lines",
+              "assessment": {
+                "type": "topic_exam",
+                "total_marks": 10,
+                "questions": [
+                  {"question": "Identify two types of lines used in drawing.", "marks": 4, "command_word": "Identify"},
+                  {"question": "Explain the use of shading in drawings.", "marks": 6, "command_word": "Explain"}
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

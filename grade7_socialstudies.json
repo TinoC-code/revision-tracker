@@ -1,0 +1,33 @@
+{
+  "subject": "Grade 7 Social Studies",
+  "topics": [
+    {
+      "topic_name": "Zimbabwe Yedu",
+      "subtopics": [
+        {
+          "subtopic_name": "Nzvimbo yeZimbabwe",
+          "content": "Zimbabwe iri muSouthern Africa uye yakapoteredzwa nenyika dzinoti South Africa, Botswana, Zambia neMozambique.",
+          "questions": [
+            {
+              "question": "Zimbabwe iri kudunhu ripi reAfrica?",
+              "options": ["North Africa", "West Africa", "East Africa", "Southern Africa"],
+              "answer": "Southern Africa"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Zviratidzo zvenyika",
+          "content": "Zviratidzo zvenyika yeZimbabwe zvinosanganisira mureza, rwiyo rwenyika uye jasi remaoko.",
+          "questions": [
+            {
+              "question": "Chii chinomiririra nyika paMitambo yeOlympics?",
+              "options": ["Rwiyo", "Mureza", "Mari", "Mutauro"],
+              "answer": "Mureza"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+                  

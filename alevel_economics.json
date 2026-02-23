@@ -1,0 +1,21 @@
+ {
+  "subject": "A-Level Economics",
+  "topics": [
+    {
+      "topic_name": "Demand and Supply",
+      "subtopics": [
+        {
+          "subtopic_name": "Law of Demand",
+          "content": "As price increases, quantity demanded decreases, ceteris paribus.",
+          "questions": [
+            {
+              "question": "Inverse relationship exists between:",
+              "options": ["Price and demand", "Price and supply", "Income and demand", "Demand and population"],
+              "answer": "Price and demand"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

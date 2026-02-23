@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Test Results</h1>
+<p>Your score: {{ score }} / {{ total }}</p>
+
+<ul>
+    {% for r in results %}
+        <li>
+            <strong>{{ r.question }}</strong><br>
+            Your answer: {{ r.your_answer }}<br>
+            Correct answer: {{ r.correct_answer }}<br>
+            {% if r.is_correct %}
+                ✅ Correct
+            {% else %}
+                ❌ Incorrect
+            {% endif %}
+        </li>
+    {% endfor %}
+</ul>
+
+<a href="/subjects" class="get-started-btn small-btn">Back to Subjects</a>
+
+</body>
+</html>

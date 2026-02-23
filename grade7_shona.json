@@ -1,0 +1,37 @@
+{
+  "subject": "Grade 7 Shona",
+  "topics": [
+    {
+      "topic_name": "Zvivakashure zveMutauro",
+      "subtopics": [
+        {
+          "subtopic_name": "Mazita (Nouns)",
+          "content": "Mazita mazwi anopa zita remunhu, chinhu, nzvimbo kana mhuka. Mazita anogona kuva mazita chaiwo kana akajairika.",
+          "questions": [
+            {
+              "question": "Nderipi izwi riri zita?",
+              "options": ["Kumhanya", "Mudzidzisi", "Zvakanaka", "Nekukurumidza"],
+              "answer": "Mudzidzisi"
+            },
+            {
+              "question": "Harare izita rei?",
+              "options": ["Zita remhuka", "Zita remunhu", "Zita renzvimbo", "Zita rechinhu"],
+              "answer": "Zita renzvimbo"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Zviito (Verbs)",
+          "content": "Zviito mazwi anoratidza zvinoitwa kana mamiriro aripo.",
+          "questions": [
+            {
+              "question": "Nderipi izwi rinoratidza chiito?",
+              "options": ["Chigaro", "Kudya", "Kurumidza", "Zvakanaka"],
+              "answer": "Kudya"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

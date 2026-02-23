@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ subtopic.subtopic_name }} - Test</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>{{ subtopic.subtopic_name }} - Test</h1>
+
+<form method="POST">
+    {% for q in questions %}
+        {% set i = loop.index0 %}
+        <div class="question">
+            <p><strong>{{ loop.index }}. {{ q.question }}</strong></p>
+            {% for option in q.options %}
+                <label>
+                    <input type="radio" name="q{{ i }}" value="{{ option }}" required> {{ option }}
+                </label><br>
+            {% endfor %}
+        </div>
+        <hr>
+    {% endfor %}
+    <button type="submit" class="get-started-btn">Submit Answers</button>
+</form>
+
+<a href="/subjects" class="get-started-btn small-btn">Back to Subjects</a>
+
+</body>
+</html>

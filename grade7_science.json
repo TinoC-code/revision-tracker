@@ -1,0 +1,43 @@
+{
+  "subject": "Grade 7 Science",
+  "topics": [
+    {
+      "topic_name": "Living and Non-Living Things",
+      "subtopics": [
+        {
+          "subtopic_name": "Characteristics of Living Things",
+          "content": "Living things show life processes such as movement, respiration, growth, reproduction and sensitivity.",
+          "questions": [
+            {
+              "question": "Which of the following is a living thing?",
+              "options": ["Stone", "Chair", "Dog", "Book"],
+              "answer": "Dog"
+            },
+            {
+              "question": "Which process involves making new organisms?",
+              "options": ["Growth", "Respiration", "Reproduction", "Movement"],
+              "answer": "Reproduction"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Matter",
+      "subtopics": [
+        {
+          "subtopic_name": "States of Matter",
+          "content": "Matter exists in three states: solid, liquid and gas.",
+          "questions": [
+            {
+              "question": "Which state of matter has a fixed shape?",
+              "options": ["Solid", "Liquid", "Gas", "Air"],
+              "answer": "Solid"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

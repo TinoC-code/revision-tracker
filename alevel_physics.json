@@ -1,0 +1,37 @@
+{
+  "subject": "A-Level Physics",
+  "topics": [
+    {
+      "topic_name": "Mechanics",
+      "subtopics": [
+        {
+          "subtopic_name": "Motion",
+          "content": "Motion is described using displacement, velocity and acceleration.",
+          "questions": [
+            {
+              "question": "What is the unit of acceleration?",
+              "options": ["m", "m/s", "m/s²", "N"],
+              "answer": "m/s²"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic_name": "Electricity",
+      "subtopics": [
+        {
+          "subtopic_name": "Electric Fields",
+          "content": "An electric field is a region where an electric force is experienced.",
+          "questions": [
+            {
+              "question": "Which particle carries a negative charge?",
+              "options": ["Proton", "Neutron", "Electron", "Ion"],
+              "answer": "Electron"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

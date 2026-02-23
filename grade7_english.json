@@ -1,0 +1,59 @@
+{
+  "subject": "Grade 7 English",
+  "topics": [
+    {
+      "topic_name": "Grammar",
+      "subtopics": [
+        {
+          "subtopic_name": "Nouns",
+          "content": "A noun is the name of a person, place, animal or thing. Nouns can be common or proper.",
+          "questions": [
+            {
+              "question": "Which word is a noun?",
+              "options": ["Run", "Teacher", "Quickly", "Blue"],
+              "answer": "Teacher"
+            },
+            {
+              "question": "Which is a proper noun?",
+              "options": ["city", "school", "Harare", "river"],
+              "answer": "Harare"
+            }
+          ]
+        },
+        {
+          "subtopic_name": "Verbs",
+          "content": "A verb is a word that shows action or state of being.",
+          "questions": [
+            {
+              "question": "Which word is a verb?",
+              "options": ["Happy", "Jump", "Chair", "Slow"],
+              "answer": "Jump"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "topic_name": "Comprehension",
+      "subtopics": [
+        {
+          "subtopic_name": "Reading for Understanding",
+          "content": "Comprehension tests a learner’s ability to understand, interpret and respond to a passage.",
+          "questions": [
+            {
+              "question": "Why is reading important?",
+              "options": [
+                "To pass time",
+                "To understand information",
+                "To decorate books",
+                "To avoid writing"
+              ],
+              "answer": "To understand information"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

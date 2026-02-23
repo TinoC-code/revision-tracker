@@ -1,0 +1,21 @@
+{
+  "subject": "A-Level History",
+  "topics": [
+    {
+      "topic_name": "Nationalism",
+      "subtopics": [
+        {
+          "subtopic_name": "African Nationalism",
+          "content": "African nationalism aimed to end colonial rule and achieve independence.",
+          "questions": [
+            {
+              "question": "Main aim of African nationalism?",
+              "options": ["Trade", "Colonialism", "Independence", "Migration"],
+              "answer": "Independence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
